@@ -1,0 +1,196 @@
+{"logTime": "0917/090809", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/092339", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/092928", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/145839", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/151316", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/151856", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/152816", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/153140", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/153719", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/154619", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/155413", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/160420", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0917/162055", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0918/150340", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0920/050441", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0920/053404", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0920/054203", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0922/165807", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0923/065310", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0923/083905", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "0926/074623", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "1029/140810", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=extensions.last_chrome_version, new_value=\"156.0.4314.50\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=gaia_cookie.periodic_report_time_2, new_value=\"13437756490890456\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=1, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=signin.account_preview_data_last_update, new_value=\"13437756490897028\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=profile.network_pbs, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=extensions.settings, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=extensions.settings, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=profile.password_hash_data_list, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13437756490917115\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13437756490918106\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=muid.last_sync, new_value=\"13437756490918215\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=bookmark.storage_computation_last_update, new_value=\"13437756490918363\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=commerce_daily_metrics_last_update_time, new_value=\"13437756490918521\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=edge.services.signin_scoped_device_id, new_value=\"f4f5694f-74cd-4ad2-8215-a7e1e69ca304\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=account_tracker_service_last_update, new_value=\"13437756490919037\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=autofill.last_version_deduped, new_value=156, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=autofill.credit_card_enabled, new_value=false, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=enable_edge_collections, new_value=false, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=resolve_navigation_errors_use_web_service.enabled, new_value=false, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=alternate_error_pages.enabled, new_value=false, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=in_product_help.session_start_time, new_value=\"13437756490962046\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=in_product_help.session_number, new_value=9, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=in_product_help.session_last_active_time, new_value=\"13437756490962046\", source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=in_product_help.recent_session_start_times, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=autocomplete.retention_policy_last_version, new_value=156, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1029/140810", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
+{"logTime": "1029/140811", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=1, source=unknown"}
+{"logTime": "1029/140811", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1029/140811", "level": "INFO", "message": "Preference changed: name=edge_rewards.refresh_status_muted_until, new_value=\"13438361291199380\", source=unknown"}
+{"logTime": "1029/140811", "level": "INFO", "message": "Preference changed: name=fsd.retention_policy_last_version, new_value=156, source=unknown"}
+{"logTime": "1029/140820", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1029/140820", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1029/140820", "level": "INFO", "message": "Preference changed: name=edge.bookmarks.last_dup_info_record_time, new_value=\"13437756500928371\", source=unknown"}
+{"logTime": "1029/140831", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1029/140840", "level": "INFO", "message": "Preference changed: name=profile.last_time_password_store_metrics_reported, new_value=1793282920.90707, source=unknown"}
+{"logTime": "1029/140840", "level": "INFO", "message": "Preference changed: name=edge_wallet.passwords.password_lost_report_date, new_value=\"13437756520907394\", source=unknown"}
+{"logTime": "1029/140850", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1029/140910", "level": "INFO", "message": "Preference changed: name=password_manager.account_store_backup_password_cleaning_last_timestamp, new_value=\"13437756550910652\", source=unknown"}
+{"logTime": "1029/140910", "level": "INFO", "message": "Preference changed: name=password_manager.profile_store_backup_password_cleaning_last_timestamp, new_value=\"13437756550911380\", source=unknown"}
+{"logTime": "1029/140920", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1029/144435", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1029/144435", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=extensions.last_chrome_version, new_value=\"158.0.4370.45\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=gaia_cookie.periodic_report_time_2, new_value=\"13440348188764820\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=profile.background_password_check, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=1, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=profile.network_pbs, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=extensions.settings, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=extensions.settings, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=profile.password_hash_data_list, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13440348188797141\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13440348188797726\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=muid.last_sync, new_value=\"13440348188798141\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=bookmark.storage_computation_last_update, new_value=\"13440348188798321\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=commerce_daily_metrics_last_update_time, new_value=\"13440348188798884\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=edge.services.signin_scoped_device_id, new_value=\"c21ddb81-65d3-4fcd-ac08-14edecae448d\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=account_tracker_service_last_update, new_value=\"13440348188799736\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=autofill.last_version_deduped, new_value=158, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=autofill.credit_card_enabled, new_value=false, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=resolve_navigation_errors_use_web_service.enabled, new_value=false, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=alternate_error_pages.enabled, new_value=false, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=in_product_help.session_start_time, new_value=\"13440348188846212\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=in_product_help.session_number, new_value=10, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=in_product_help.session_last_active_time, new_value=\"13440348188846212\", source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=in_product_help.recent_session_start_times, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=autocomplete.retention_policy_last_version, new_value=158, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=1, source=unknown"}
+{"logTime": "1128/140308", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1128/140309", "level": "INFO", "message": "Preference changed: name=edge_rewards.refresh_status_muted_until, new_value=\"13440952989091304\", source=unknown"}
+{"logTime": "1128/140309", "level": "INFO", "message": "Preference changed: name=fsd.retention_policy_last_version, new_value=158, source=unknown"}
+{"logTime": "1128/140314", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1128/140314", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=1, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=profile.network_pbs, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=profile.password_hash_data_list, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13440359672647105\", source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13440359672647643\", source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=edge.services.signin_scoped_device_id, new_value=\"7c08c2a7-1861-465a-a3b5-4227cd00302f\", source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=autofill.credit_card_enabled, new_value=false, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=resolve_navigation_errors_use_web_service.enabled, new_value=false, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=alternate_error_pages.enabled, new_value=false, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=in_product_help.session_last_active_time, new_value=\"13440359672671199\", source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=1, source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=edge_rewards.coachmark_promotions, new_value=[object], source=unknown"}
+{"logTime": "1128/171432", "level": "INFO", "message": "Preference changed: name=edge_rewards.hva_promotions, new_value=[object], source=unknown"}
+{"logTime": "1128/171442", "level": "INFO", "message": "Preference changed: name=edge.bookmarks.last_dup_info_record_time, new_value=\"13440359682654682\", source=unknown"}
+{"logTime": "1128/171442", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171442", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171452", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171502", "level": "INFO", "message": "Preference changed: name=profile.last_time_password_store_metrics_reported, new_value=1795886102.631579, source=unknown"}
+{"logTime": "1128/171502", "level": "INFO", "message": "Preference changed: name=edge_wallet.passwords.password_lost_report_date, new_value=\"13440359702631708\", source=unknown"}
+{"logTime": "1128/171512", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171532", "level": "INFO", "message": "Preference changed: name=password_manager.account_store_backup_password_cleaning_last_timestamp, new_value=\"13440359732629961\", source=unknown"}
+{"logTime": "1128/171532", "level": "INFO", "message": "Preference changed: name=password_manager.profile_store_backup_password_cleaning_last_timestamp, new_value=\"13440359732630337\", source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=profile.password_hash_data_list, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=autofill.credit_card_enabled, new_value=false, source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=resolve_navigation_errors_use_web_service.enabled, new_value=false, source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=alternate_error_pages.enabled, new_value=false, source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=in_product_help.session_last_active_time, new_value=\"13440359742565356\", source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=profile.network_pbs, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "UserPrefStore loaded: error=NONE (0)"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13440359742584025\", source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=schedule_to_flush_to_disk, new_value=\"13440359742584643\", source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=extensions.chrome_url_overrides, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=edge.services.signin_scoped_device_id, new_value=\"b2e8291e-818e-44ce-8b03-9eaa2fe177d8\", source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=optimization_guide.previously_registered_optimization_types, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=edge_rewards.coachmark_promotions, new_value=[object], source=unknown"}
+{"logTime": "1128/171542", "level": "INFO", "message": "Preference changed: name=edge_rewards.hva_promotions, new_value=[object], source=unknown"}
+{"logTime": "1128/171552", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171552", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171642", "level": "INFO", "message": "Preference changed: name=password_manager.account_store_backup_password_cleaning_last_timestamp, new_value=\"13440359802554844\", source=unknown"}
+{"logTime": "1128/171642", "level": "INFO", "message": "Preference changed: name=password_manager.profile_store_backup_password_cleaning_last_timestamp, new_value=\"13440359802555163\", source=unknown"}
+{"logTime": "1128/171652", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/171822", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1128/171832", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1128/180721", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=2, source=unknown"}
+{"logTime": "1128/180721", "level": "INFO", "message": "Preference changed: name=sessions.session_data_status, new_value=3, source=unknown"}
